@@ -3,7 +3,7 @@
 A paleta do **ItAluga** nasce do logotipo: o verde da mata e do rio de Itacoatiara e o amarelo do sol que aparece dentro do pin. São cinco cores, organizadas em **principais** e **secundárias**, cada uma com um propósito definido na interface.
 
 <div align="center">
-  <img width="4920" height="2320" alt="SKETCHES (1)" src="https://github.com/user-attachments/assets/361ec06d-522c-4c19-8b43-7f71d8c46e70" />
+  <img src="img/paleta de cores.jpeg" alt="Paleta de cores do ItAluga: Verde profundo #123B3A, Verde rio #1F6B5C, Amarelo terra #F2B84B, Verde névoa #DDEBE5 e Off-white #F6F7F2" width="900">
   <br>
   <sub>Paleta de cores do ItAluga.</sub>
 </div>
@@ -82,11 +82,11 @@ O contraste foi calculado pela fórmula da WCAG 2.1 e conferido no [WebAIM Contr
 
 ### Cores de estado
 
-A paleta principal não tem uma cor própria para erro. Por isso, o estado de erro usa um vermelho de apoio, sempre junto com **ícone e mensagem**, e nunca só com cor:
+A paleta não tem uma cor própria para erro. No protótipo, o erro aparece em uma **faixa neutra com borda em verde profundo**, com **ícone de alerta (⚠) e mensagem escrita**, e nunca só com cor. O texto da faixa é verde profundo, com contraste de **6,53:1**:
 
-| Estado | Cor | Contraste | Uso |
+| Estado | Como aparece | Contraste | Uso |
 | :--- | :---: | :---: | :--- |
-| Erro | `#B3261E` | 6,07:1 sobre Off-white; 5,32:1 sobre Verde névoa | Texto e ícone de alerta, com a mensagem do que corrigir |
+| Erro | Faixa neutra com ícone ⚠ e texto em Verde profundo | 6,53:1 | Mensagem de erro no topo do formulário (*Código incorreto ou expirado*, *Telefone não cadastrado ou falha no envio*) |
 | Sucesso | Verde rio `#1F6B5C` | 5,88:1 sobre Off-white | Ícone de confirmação e mensagens de conclusão |
 | Aviso | Amarelo terra com texto em Verde profundo | 6,85:1 | Faixas de aviso |
 
@@ -108,7 +108,7 @@ A paleta principal não tem uma cor própria para erro. Por isso, o estado de er
 | Verde profundo | Barra superior das telas de busca, menu inferior, botões *Prosseguir*, *Buscar* e *Solicitar aluguel*, títulos |
 | Verde rio | Indicador de etapas do cadastro, ícones, links (*Reenviar código*, *Alterar telefone*), degradê dos fundos de entrada |
 | Amarelo terra | *Criar conta*, *Entrar*, *Ouvir*, *Voltar pro início*, ícones de categoria |
-| Verde névoa | Cartões de resultados, campos de recursos de apoio e de confirmar identidade |
+| Verde névoa | Fundo das telas de cadastro e de recuperar senha, cartões de resultados, campos de recursos de apoio e de confirmar identidade |
 | Off-white | Campos de texto, texto sobre verde profundo, botão *Fazer login* |
 
 # Tipografia
@@ -146,18 +146,18 @@ Baseada nos papéis de texto do Material Design 3 (título, corpo e rótulo):
 | Nível | Fonte e peso | Tamanho | Cor sobre fundo | Exemplo no protótipo |
 | :--- | :--- | :---: | :--- | :--- |
 | **Título de tela** | Cal Sans | 36 | Verde profundo sobre cartão claro (9,98:1 a 11,39:1) | *Criar minha conta*, *Recuperar senha* |
-| **Botão** | Cal Sans | 32 | Off-white sobre verde profundo (11,39:1) ou verde profundo sobre amarelo (6,85:1) | *Prosseguir*, *Entrar* |
+| **Botão** | Cal Sans (no onboarding, Poppins SemiBold) | 28 a 32 (no onboarding, 16) | Off-white sobre verde profundo (11,39:1) ou verde profundo sobre amarelo (6,85:1) | *Prosseguir*, *Entrar* |
 | **Corpo** | Poppins Light | mínimo 16 px | Verde profundo sobre off-white (11,39:1) | *Enviamos um código de verificação...* |
-| **Rótulo de campo** | Poppins Regular ou Medium | mínimo 14 px | Verde profundo sobre cartão claro | *Nome completo*, *Telefone* |
-| **Legenda e apoio** | Poppins Regular | mínimo 14 px | Verde rio sobre off-white (5,88:1) | *Reenviar código*, regras da senha |
+| **Rótulo de campo** | Poppins SemiBold | 18 a 20 px | Verde profundo sobre cartão claro | *Nome completo*, *Telefone* |
+| **Legenda e apoio** | Poppins Regular | 12 a 16 px | Verde rio sobre off-white (5,88:1) | *Reenviar código*, regras da senha |
  
  
 ## Tipografia e acessibilidade
  
 | Aspecto | Decisão |
 | :--- | :--- |
-| **Tamanho mínimo** | Corpo de texto a partir de 16 px e legendas e rótulos a partir de 14 px |
-| **Peso do texto pequeno** | O Light é usado em textos de tamanho confortável. Para textos pequenos (legendas, rótulos e regras da senha), usa-se **Regular**, porque o traço fino do Light perde nitidez em tamanho reduzido |
+| **Tamanho mínimo** | Corpo de texto e rótulos de campo a partir de 16 px. Apenas os nomes das categorias e as avaliações dos cartões usam 12 px, sempre em Regular ou SemiBold |
+| **Peso do texto pequeno** | O Light é usado em textos de tamanho confortável. Para textos pequenos (legendas, avaliações e regras da senha), usa-se **Regular**, porque o traço fino do Light perde nitidez em tamanho reduzido |
 | **Espaçamento entre linhas** | Cerca de 1,4 a 1,5 vezes o tamanho da fonte nos parágrafos |
 | **Sem texto em caixa-alta contínua** | Palavras em maiúsculas e minúsculas são mais fáceis de reconhecer do que blocos em caixa-alta |
 | **Títulos curtos** | Frases de poucas palavras, o que evita quebras de linha nos títulos em Cal Sans |
@@ -175,4 +175,3 @@ Baseada nos papéis de texto do Material Design 3 (título, corpo e rótulo):
 | Links em **Poppins** verde rio, sublinhados | Distinguem-se do texto comum sem depender só da cor |
  
 Referências: [Google Fonts](https://fonts.google.com/) · [Cal Sans](https://fonts.google.com/specimen/Cal+Sans) · [Poppins](https://fonts.google.com/specimen/Poppins)
- 
