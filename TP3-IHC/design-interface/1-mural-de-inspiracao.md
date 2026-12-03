@@ -78,4 +78,4 @@ Usamos o Material Design 3 como guia de estilo para os componentes:
 
 ## Fontes
  
-As imagens são capturas de telas de aplicativos e projetos de design publicados na web, usadas **apenas para fins acadêmicos**. ( Pergunta do marcos as fonte que ele lembrar)
+As imagens são capturas de telas de aplicativos e projetos de design publicados no [Behance](https://www.behance.net/), usadas **apenas para fins acadêmicos**. 
