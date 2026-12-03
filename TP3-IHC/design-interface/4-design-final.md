@@ -15,7 +15,6 @@ Este documento apresenta as telas do **ItAluga** desenvolvidas no Figma e os flu
 | 3 | [Acessibilidade](#3-acessibilidade) | 4 | HTA 2 | 1.2 | 3 | ✅ |
 | 4 | [Buscar e alugar equipamento](#4-buscar-e-alugar-equipamento) | 6 | HTA 5 e 6 | 3.1 | 4 | ✅ |
 | 5 | [Anunciar equipamento](#5-anunciar-equipamento) | 6 | HTA 3 | 2.1 | 5 | ✅ |
-| 6 | [Estados de erro](#6-estados-de-erro) | 3 | HTA 2 | 1.1 e 1.3 | | ✅ |
 
 
 ## 0. Onboarding
