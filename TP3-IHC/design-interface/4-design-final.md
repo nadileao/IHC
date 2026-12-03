@@ -52,10 +52,6 @@ Fluxo de entrada: o usuário vê a tela inicial, cria a conta em três etapas (d
 | Login | Telefone, senha, *Lembrar-me*, **Entrar**, links *Recuperar senha* e *Criar conta* | 
 
 
-**Diagrama MoLIC correspondente:**
-[Conta e Acesso](#1-conta-e-acesso)
-
-
 ## 2. Recuperar senha
 
 Para quem esqueceu a senha: o usuário informa o telefone, confirma o código recebido e define uma nova senha.
@@ -70,8 +66,6 @@ Para quem esqueceu a senha: o usuário informa o telefone, confirma o código re
 | Confirmar código | Aviso de envio, campos do código, links *Reenviar código* e *Alterar telefone* e **Prosseguir** | 
 | Nova senha | Nova senha e confirmação, regras da senha e **Redefinir senha** | 
 | Senha redefinida | Ícone de confirmação, mensagem *Senha redefinida!* e **Entrar** | 
-
-**Diagrama MoLIC correspondente:** [1.3 Recuperar senha](../02-ideacao/5-molic.md#13-recuperar-minha-senha)
 
 
 ## 3. Acessibilidade
@@ -88,8 +82,6 @@ No primeiro acesso, o usuário decide se quer adaptar a tela. Se escolher adapta
 | Recursos de apoio | Caixas de seleção para cada recurso e **Aplicar recursos** | Escolher recursos de apoio |
 | Prévia | Exemplo de texto com os recursos, botão **Ouvir**, lista dos recursos ativos, **Aprovar e continuar** e link *Alterar recursos* | Conferir layout adaptado |
 | Equipamentos | Botão **Aa** no topo, busca, categorias e lista de equipamentos | Pesquisar equipamentos |
-
- **Diagrama MoLIC correspondente:** [1.2 Acesso](../02-ideacao/5-molic.md#12-entrar-no-sistema-e-ajustar-acessibilidade-acesso)
 
 ## 4. Buscar e alugar equipamento
 
@@ -109,9 +101,6 @@ Fluxo do locatário: vê a tela inicial, busca o equipamento, examina os resulta
 | Confirmar identidade | Foto do RG/CNH, reconhecimento facial, comprovante de residência e **Prosseguir** | Confirmar minha identidade |
 | Aluguel solicitado | Ícone de confirmação, mensagem *Seu pedido foi enviado para o locador*, detalhes do pedido (período, produto e total) e **Voltar pro início** | Pedir aluguel, seguido de Acompanhar resposta do locador |
 
-**Diagrama MoLIC correspondente:**
-[3.1 Buscar e alugar](../02-ideacao/5-molic.md#31-buscar-e-alugar-equipamento) 
-
 ## 5. Anunciar equipamento
  
 Fluxo do locador: descreve o equipamento em seções numeradas, define preços e regras, confirma a identidade (se ainda não foi validada), acompanha a análise dos documentos, revisa e publica o anúncio.
@@ -129,8 +118,6 @@ Fluxo do locador: descreve o equipamento em seções numeradas, define preços e
 | Documentos em análise | Título *Documentos em análise*, situação de cada item (documento, selfie e comprovante em análise) | 
 | Revisar anúncio | Foto do equipamento, categoria, quantidade de fotos, preço da diária, retirada, **Confirmar e ativar** e link *Alterar informações* | 
 | Anúncio ativo | Ícone de confirmação, mensagem *Seu anúncio já está visível para os locatários*, cartão do anúncio (foto, nome e diária) e **Concluir** | 
-
-**Diagrama MoLIC correspondente:** [2.1 Anunciar](../02-ideacao/5-molic.md#21-anunciar-equipamento) 
 
 ## Do sketch ao design final
 
