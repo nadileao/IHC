@@ -10,12 +10,11 @@ Este documento apresenta as telas do **ItAluga** desenvolvidas no Figma e os flu
 | # | Fluxo | Telas | HTA | MoLIC | Sketch | Status |
 | :-: | :--- | :-: | :-: | :-: | :-: | :-: |
 | 0 | [Onboarding](#0-onboarding) (tutorial de primeiro acesso) | 3 | | | | ✅ |
-| 1 | [Entrada, criar conta e login](#1-entrada-criar-conta-e-login) | 6 | HTA 1 e 2 | 1.1 e 1.2 | 1 e 3 | ✅ |
-| 2 | [Recuperar senha](#2-recuperar-senha) | 4 | HTA 2 | 1.3 | 2 | ✅ |
-| 3 | [Acessibilidade](#3-acessibilidade) | 4 | HTA 2 | 1.2 | 3 | ✅ |
-| 4 | [Buscar e alugar equipamento](#4-buscar-e-alugar-equipamento) | 6 | HTA 5 e 6 | 3.1 | 4 | ✅ |
-| 5 | [Anunciar equipamento](#5-anunciar-equipamento) | 6 | HTA 3 | 2.1 | 5 | ✅ |
-
+| 1 | [Entrada, criar conta e login](#1-entrada-criar-conta-e-login) | 6 | [HTA 1 e 2](../../Design-IHC/02-ideacao/4-htas.md#hta-1-criar-minha-conta) | [1.1 e 1.2](../../Design-IHC/02-ideacao/5-molic.md#11-criar-minha-conta-cadastro) | [1 e 3](../../Design-IHC/03-prototipacao/1-sketches.md#1-criar-conta) | ✅ |
+| 2 | [Recuperar senha](#2-recuperar-senha) | 4 | [HTA 2](../../Design-IHC/02-ideacao/4-htas.md#hta-2-entrar-na-minha-conta) | [1.3](../../Design-IHC/02-ideacao/5-molic.md#13-recuperar-minha-senha) | [2](../../Design-IHC/03-prototipacao/1-sketches.md#2-recuperar-senha) | ✅ |
+| 3 | [Acessibilidade](#3-acessibilidade) | 4 | [HTA 2](../../Design-IHC/02-ideacao/4-htas.md#hta-2-entrar-na-minha-conta) | [1.2](../../Design-IHC/02-ideacao/5-molic.md#12-entrar-no-sistema-e-ajustar-acessibilidade-acesso) | [3](../../Design-IHC/03-prototipacao/1-sketches.md#3-entrar-e-ajustar-acessibilidade) | ✅ |
+| 4 | [Buscar e alugar equipamento](#4-buscar-e-alugar-equipamento) | 6 | [HTA 5 e 6](../../Design-IHC/02-ideacao/4-htas.md#hta-5-encontrar-um-equipamento) | [3.1](../../Design-IHC/02-ideacao/5-molic.md#31-buscar-e-alugar-equipamento) | [4](../../Design-IHC/03-prototipacao/1-sketches.md#4-buscar-e-alugar-equipamento) | ✅ |
+| 5 | [Anunciar equipamento](#5-anunciar-equipamento) | 6 | [HTA 3](../../Design-IHC/02-ideacao/4-htas.md#hta-3-colocar-um-equipamento-para-alugar) | [2.1](../../Design-IHC/02-ideacao/5-molic.md#21-anunciar-equipamento) | [5](../../Design-IHC/03-prototipacao/1-sketches.md#5-anunciar-equipamento) | ✅ |
 
 ## 0. Onboarding
  
