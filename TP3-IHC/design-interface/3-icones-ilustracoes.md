@@ -116,22 +116,6 @@ As ilustrações seguem o padrão visual da biblioteca **[Flaticon](https://www.
 | **Conteúdo** | Pessoas e equipamentos do cotidiano, que reforçam a mensagem de cada tela |
 | **Uso** | Onboarding, estados de sucesso e telas vazias. As **fotos reais** ficam só para os equipamentos, para que o usuário confie no que vai alugar |
 
-| Onde aparece | O que mostra |
-| :--- | :--- |
-| Onboarding, tela 1 | Pessoa com equipamento parado, transformando-o em renda |
-| Onboarding, tela 2 | Mapa ou cidade com itens por perto |
-| Onboarding, tela 3 | Identidade, fotos e avaliações, ligadas a segurança |
-| Conta criada e aluguel solicitado | Ícone de confirmação |
-
-> _Colocar aqui os prints das ilustrações finais e dos créditos. Se alguma tela do protótipo ainda não tiver ilustração, retirar a linha correspondente._
-
-### Créditos e origem das imagens
-
-- **Phosphor Icons:** licença MIT, uso livre.
-- **Flaticon:** a licença gratuita exige **atribuição** aos autores. _Listar aqui os autores e os links dos ícones e ilustrações usados._
-- **Logotipo e conjuntos de ícones:** _informar como foram produzidos (por exemplo, geração com apoio de IA e ajustes no Figma pela equipe). O mesmo deve constar na Declaração de Uso de IA do README principal._
-
----
 
 ## Comunicabilidade: signos escolhidos
 
