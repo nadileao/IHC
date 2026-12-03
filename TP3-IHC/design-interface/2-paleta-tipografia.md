@@ -113,7 +113,7 @@ A paleta principal não tem uma cor própria para erro. Por isso, o estado de er
 
 # Tipografia
  
-O ItAluga usa duas fontes do [Google Fonts](https://fonts.google.com/): uma de personalidade para os **títulos** e uma de leitura confortável para o **corpo de texto**.
+O ItAluga usa duas fontes do Google Fonts: uma de personalidade para os **títulos** e uma de leitura confortável para o **corpo de texto**.
 
 <div align="center">
   <img src="img/image.png" alt="Logotipo, paleta de cores e fontes do ItAluga: Cal Sans e Poppins Light" width="500"> <br>
@@ -141,17 +141,16 @@ O ItAluga usa duas fontes do [Google Fonts](https://fonts.google.com/): uma de p
  
 ## Hierarquia tipográfica
  
-Baseada nos papéis de texto do [Material Design 3](https://m3.material.io/styles/typography/overview) (título, corpo e rótulo):
+Baseada nos papéis de texto do Material Design 3 (título, corpo e rótulo):
  
 | Nível | Fonte e peso | Tamanho | Cor sobre fundo | Exemplo no protótipo |
 | :--- | :--- | :---: | :--- | :--- |
-| **Título de tela** | Cal Sans | _confirmar no Figma_ | Verde profundo sobre cartão claro (9,98:1 a 11,39:1) | *Criar minha conta*, *Recuperar senha* |
-| **Botão** | Cal Sans | _confirmar no Figma_ | Off-white sobre verde profundo (11,39:1) ou verde profundo sobre amarelo (6,85:1) | *Prosseguir*, *Entrar* |
+| **Título de tela** | Cal Sans | 36 | Verde profundo sobre cartão claro (9,98:1 a 11,39:1) | *Criar minha conta*, *Recuperar senha* |
+| **Botão** | Cal Sans | 32 | Off-white sobre verde profundo (11,39:1) ou verde profundo sobre amarelo (6,85:1) | *Prosseguir*, *Entrar* |
 | **Corpo** | Poppins Light | mínimo 16 px | Verde profundo sobre off-white (11,39:1) | *Enviamos um código de verificação...* |
 | **Rótulo de campo** | Poppins Regular ou Medium | mínimo 14 px | Verde profundo sobre cartão claro | *Nome completo*, *Telefone* |
 | **Legenda e apoio** | Poppins Regular | mínimo 14 px | Verde rio sobre off-white (5,88:1) | *Reenviar código*, regras da senha |
  
-> _Conferir no Figma os tamanhos reais usados e preencher a coluna **Tamanho**. Os mínimos indicados são os valores que a equipe adota como referência de acessibilidade._
  
 ## Tipografia e acessibilidade
  
@@ -175,5 +174,5 @@ Baseada nos papéis de texto do [Material Design 3](https://m3.material.io/style
 | Botão em **Cal Sans** off-white sobre verde profundo | Ação de continuar, com contraste de 11,39:1 |
 | Links em **Poppins** verde rio, sublinhados | Distinguem-se do texto comum sem depender só da cor |
  
-Referências: [Google Fonts](https://fonts.google.com/) · [Material Design 3: tipografia](https://m3.material.io/styles/typography/overview) · [Cal Sans](https://fonts.google.com/specimen/Cal+Sans) · [Poppins](https://fonts.google.com/specimen/Poppins)
+Referências: [Google Fonts](https://fonts.google.com/) · [Cal Sans](https://fonts.google.com/specimen/Cal+Sans) · [Poppins](https://fonts.google.com/specimen/Poppins)
  
