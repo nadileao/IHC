@@ -1,7 +1,5 @@
 # Design final
 
-[⬅ Voltar ao TP3](../../README.md)
-
 Este documento apresenta as telas do **ItAluga** desenvolvidas no Figma e os fluxos do protótipo interativo. As telas partem dos [sketches](../../../Design-IHC/03-prototipacao/1-sketches.md) do TP2 e seguem os [diagramas MoLIC](../../../Design-IHC/02-ideacao/5-molic.md) e os [HTAs](../../../Design-IHC/02-ideacao/4-htas.md).
 
 🔗 **Protótipo interativo no Figma:** _COLAR AQUI O LINK_
