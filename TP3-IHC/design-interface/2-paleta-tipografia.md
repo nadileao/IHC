@@ -117,7 +117,7 @@ O ItAluga usa duas fontes do Google Fonts: uma de personalidade para os **títul
 
 <div align="center">
   <img width="4920" height="2320" alt="SKETCHES (2)" src="https://github.com/user-attachments/assets/7cd69d29-dba6-4e29-8349-80bb9a9714c2" />
-  <sub>Logotipo, paleta e fontes do ItAluga.</sub>
+  <sub>Fontes do ItAluga.</sub>
 </div>
  
 | Uso | Fonte | Estilo | Onde aparece | Link |
