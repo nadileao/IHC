@@ -79,7 +79,7 @@ O mesmo ícone comunica a mesma ação em todas as telas.
 | Rosto em moldura | Regular | Reconhecimento facial | Confirmação de identidade | *Reconhecimento facial* |
 | Documento | Fill | Enviar um documento | Confirmação de identidade | *Comprovante de residência* |
 
-> _Conferir se cada ícone aparece nas telas indicadas e ajustar a tabela. Se houver outros ícones (confirmação, alerta, **Aa** de acessibilidade), acrescentar uma linha para cada um._
+
 
 ---
 
