@@ -65,6 +65,15 @@ Para quem esqueceu a senha: o usuário informa o telefone, confirma o código re
 | Nova senha | Nova senha e confirmação, regras da senha e **Redefinir senha** | 
 | Senha redefinida | Ícone de confirmação, mensagem *Senha redefinida!* e **Entrar** | 
 
+### Telas de erro
+
+Se algo der errado na recuperação de senha, o usuário vê uma tela com a mensagem do erro. Essas telas foram desenhadas no Figma, mas ficam **fora do fluxo do protótipo interativo** (nenhum botão leva até elas), então estão linkadas abaixo.
+
+| Etapa | Mensagem de erro | Tela no Figma |
+| :--- | :--- | :--- |
+| 1. Identificar conta | *Telefone não cadastrado ou falha no envio.* | [Ver tela](https://www.figma.com/design/at6YckjuoaFMRR8Iks6AVu/Prototipo-ItAluga?node-id=119-682) |
+| 2. Confirmar código | *Código incorreto ou expirado.* | [Ver tela](https://www.figma.com/design/at6YckjuoaFMRR8Iks6AVu/Prototipo-ItAluga?node-id=119-703) |
+| 3. Nova senha | *As senhas não são iguais ou fogem das regras.* | [Ver tela](https://www.figma.com/design/at6YckjuoaFMRR8Iks6AVu/Prototipo-ItAluga?node-id=119-728) |
 
 ## 3. Acessibilidade
 
