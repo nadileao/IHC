@@ -92,14 +92,14 @@ Fluxo do locatário: vê a tela inicial, busca o equipamento, examina os resulta
 <tr><td align="center" width="33%"><a href="img/4-detalhe.png"><img src="img/4-detalhe.png" alt="4. Detalhe do equipamento" width="230"></a><br><sub><b>4. Detalhe do equipamento</b></sub></td><td align="center" width="33%"><a href="img/5-confirmar-identidade.png"><img src="img/5-confirmar-identidade.png" alt="5. Confirmar identidade" width="230"></a><br><sub><b>5. Confirmar identidade</b></sub></td><td align="center" width="33%"><a href="img/6-aluguel-solicitado.png"><img src="img/6-aluguel-solicitado.png" alt="6. Aluguel solicitado" width="230"></a><br><sub><b>6. Aluguel solicitado</b></sub></td></tr>
 </table>
 
-| Tela | Elementos principais | Cena do MoLIC |
-| :--- | :--- | :--- |
-| Início | Saudação, campo de busca, categorias com ícones, *Mais alugados*, faixa *Alugue com segurança!*, passos de *Como funciona?* (Busque, Reserve, Retire ou receba) e menu inferior | Pesquisar equipamentos |
-| Busca | Campo de busca, categorias, **Filtros** e **Buscar** | Pesquisar equipamentos |
-| Resultados | Quantidade de resultados e lista com foto, nome, diária, nota e botão de favoritar | Examinar resultados da busca |
-| Detalhe do equipamento | Fotos, nome, nota, diária, descrição e regras de uso, disponibilidade e **Solicitar aluguel** | Examinar anúncio |
-| Confirmar identidade | Foto do RG/CNH, reconhecimento facial, comprovante de residência e **Prosseguir** | Confirmar minha identidade |
-| Aluguel solicitado | Ícone de confirmação, mensagem *Seu pedido foi enviado para o locador*, detalhes do pedido (período, produto e total) e **Voltar pro início** | Pedir aluguel, seguido de Acompanhar resposta do locador |
+| Tela | Elementos principais | 
+| :--- | :--- | 
+| Início | Saudação, campo de busca, categorias com ícones, *Mais alugados*, faixa *Alugue com segurança!*, passos de *Como funciona?* (Busque, Reserve, Retire ou receba) e menu inferior | 
+| Busca | Campo de busca, categorias, **Filtros** e **Buscar** | 
+| Resultados | Quantidade de resultados e lista com foto, nome, diária, nota e botão de favoritar | 
+| Detalhe do equipamento | Fotos, nome, nota, diária, descrição e regras de uso, disponibilidade e **Solicitar aluguel** |
+| Confirmar identidade | Foto do RG/CNH, reconhecimento facial, comprovante de residência e **Prosseguir** | 
+| Aluguel solicitado | Ícone de confirmação, mensagem *Seu pedido foi enviado para o locador*, detalhes do pedido (período, produto e total) e **Voltar pro início** | 
 
 ## 5. Anunciar equipamento
  
