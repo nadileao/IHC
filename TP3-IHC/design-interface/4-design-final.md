@@ -76,12 +76,12 @@ No primeiro acesso, o usuário decide se quer adaptar a tela. Se escolher adapta
 <tr><td align="center" width="25%"><a href="img/1-acessibilidade.png"><img src="img/1-acessibilidade.png" alt="1. Acessibilidade" width="230"></a><br><sub><b>1. Acessibilidade</b></sub></td><td align="center" width="25%"><a href="img/2-recursos-de-apoio.png"><img src="img/2-recursos-de-apoio.png" alt="2. Recursos de apoio" width="230"></a><br><sub><b>2. Recursos de apoio</b></sub></td><td align="center" width="25%"><a href="img/3-previa.png"><img src="img/3-previa.png" alt="3. Prévia" width="230"></a><br><sub><b>3. Prévia</b></sub></td><td align="center" width="25%"><a href="img/4-equipamentos.png"><img src="img/4-equipamentos.png" alt="4. Equipamentos (botão Aa)" width="230"></a><br><sub><b>4. Equipamentos (botão Aa)</b></sub></td></tr>
 </table>
 
-| Tela | Elementos principais | Cena do MoLIC |
-| :--- | :--- | :--- |
-| Acessibilidade | Pergunta *Quer adaptar a tela para você?*, lista dos recursos (alto contraste, texto ampliado e leitura por voz), **Adaptar a tela** e **Manter padrão** | Decidir sobre acessibilidade |
-| Recursos de apoio | Caixas de seleção para cada recurso e **Aplicar recursos** | Escolher recursos de apoio |
-| Prévia | Exemplo de texto com os recursos, botão **Ouvir**, lista dos recursos ativos, **Aprovar e continuar** e link *Alterar recursos* | Conferir layout adaptado |
-| Equipamentos | Botão **Aa** no topo, busca, categorias e lista de equipamentos | Pesquisar equipamentos |
+| Tela | Elementos principais |
+| :--- | :--- |
+| Acessibilidade | Pergunta *Quer adaptar a tela para você?*, lista dos recursos (alto contraste, texto ampliado e leitura por voz), **Adaptar a tela** e **Manter padrão** |
+| Recursos de apoio | Caixas de seleção para cada recurso e **Aplicar recursos** | 
+| Prévia | Exemplo de texto com os recursos, botão **Ouvir**, lista dos recursos ativos, **Aprovar e continuar** e link *Alterar recursos* | 
+| Equipamentos | Botão **Aa** no topo, busca, categorias e lista de equipamentos | 
 
 ## 4. Buscar e alugar equipamento
 
