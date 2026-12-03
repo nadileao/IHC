@@ -116,7 +116,7 @@ A paleta principal não tem uma cor própria para erro. Por isso, o estado de er
 O ItAluga usa duas fontes do Google Fonts: uma de personalidade para os **títulos** e uma de leitura confortável para o **corpo de texto**.
 
 <div align="center">
-  <img src="img/image.png" alt="Logotipo, paleta de cores e fontes do ItAluga: Cal Sans e Poppins Light" width="500"> <br>
+  <img width="4920" height="2320" alt="SKETCHES (2)" src="https://github.com/user-attachments/assets/7cd69d29-dba6-4e29-8349-80bb9a9714c2" />
   <sub>Logotipo, paleta e fontes do ItAluga.</sub>
 </div>
  
