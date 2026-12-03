@@ -3,7 +3,7 @@
 A paleta do **ItAluga** nasce do logotipo: o verde da mata e do rio de Itacoatiara e o amarelo do sol que aparece dentro do pin. São cinco cores, organizadas em **principais** e **secundárias**, cada uma com um propósito definido na interface.
 
 <div align="center">
-  <img src="img/paleta de cores.jpeg" alt="Paleta de cores do ItAluga: Verde profundo #123B3A, Verde rio #1F6B5C, Amarelo terra #F2B84B, Verde névoa #DDEBE5 e Off-white #F6F7F2" width="900">
+  <img src="img/paleta de cores 2.jpeg" alt="Paleta de cores do ItAluga: Verde profundo #123B3A, Verde rio #1F6B5C, Amarelo terra #F2B84B, Verde névoa #DDEBE5 e Off-white #F6F7F2" width="900">
   <br>
   <sub>Paleta de cores do ItAluga.</sub>
 </div>
