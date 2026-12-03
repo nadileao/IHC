@@ -124,7 +124,19 @@ Fluxo do locador: descreve o equipamento em seções numeradas, define preços e
 | Confirmar identidade | Foto do RG/CNH, reconhecimento facial, comprovante de residência e **Prosseguir** (mesma tela do fluxo de aluguel, pedida só na primeira vez) | 
 | Documentos em análise | Título *Documentos em análise*, situação de cada item (documento, selfie e comprovante em análise) | 
 | Revisar anúncio | Foto do equipamento, categoria, quantidade de fotos, preço da diária, retirada, **Confirmar e ativar** e link *Alterar informações* | 
-| Anúncio ativo | Ícone de confirmação, mensagem *Seu anúncio já está visível para os locatários*, cartão do anúncio (foto, nome e diária) e **Concluir** | 
+| Anúncio ativo | Ícone de confirmação, mensagem *Seu anúncio já está visível para os locatários*, cartão do anúncio (foto, nome e diária) e **Concluir** |
+
+## 6. Perfil e Conta
+
+Acessada pela barra de navegação inferior, a tela de perfil exibe os dados básicos do usuário e centraliza atalhos para ajustes de acessibilidade, suporte e gerenciamento da sessão.
+
+| <img width="276" height="598" alt="Captura de tela 2026-12-03 113021" src="https://github.com/user-attachments/assets/0b4507dc-1b6a-4d46-a331-9a5c47006fd7" /> |
+| :---: |
+| **1. Perfil** |
+
+| Tela | Elementos principais |
+| :--- | :--- |
+| Perfil | Avatar e saudação (*Olá, Usuário!*), telefone cadastrado, seção **Minha conta** com opções (**Acessibilidade**, **Ajuda e tutorial**, **Trocar de conta** e **Sair da conta**) e barra de navegação inferior |
 
 ## Do sketch ao design final
 
